@@ -1,0 +1,20 @@
+﻿WiredBrainCoffee.CustomersApp
+1.0.0.0
+
+winexe
+C#
+.cs
+C:\Users\Saba\Desktop\Codes\Demo - DatabindingAndMVVM\before\WiredBrainCoffee.CustomersApp\obj\Debug\net10.0-windows\
+WiredBrainCoffee.CustomersApp
+none
+false
+TRACE;DEBUG;NET;NET10_0;NETCOREAPP;WINDOWS;WINDOWS7_0;NET5_0_OR_GREATER;NET6_0_OR_GREATER;NET7_0_OR_GREATER;NET8_0_OR_GREATER;NET9_0_OR_GREATER;NET10_0_OR_GREATER;NETCOREAPP3_0_OR_GREATER;NETCOREAPP3_1_OR_GREATER;WINDOWS7_0_OR_GREATER
+C:\Users\Saba\Desktop\Codes\Demo - DatabindingAndMVVM\before\WiredBrainCoffee.CustomersApp\App.xaml
+3-430395035
+
+1478584932
+2061880389680
+Controls\HeaderControl.xaml;MainWindow.xaml;View\CustomersView.xaml;
+
+False
+
